@@ -8,7 +8,7 @@ The live work and audit tracker is [GitHub issue #1 — Agents board](https://gi
 
 ## Preserve approved design and facts
 
-The approved custom HTML/CSS UI was restored from the Nov 2 baseline in commit `7dd1731` (parent `17e6dcd`). Do not replace it with a Tailwind rewrite, alter its visual system, or reorganize the page as part of factual edits. Treat the current typography, palette, spacing, layout, hero treatment, and section order as approved. Make only scoped, explicitly authorized changes; accessibility improvements must retain the intended visual design and should be recorded in issue #1.
+The approved custom HTML/CSS UI was restored from the Nov 2 baseline commit `17e6dcd` in restoration commit `7dd1731`. Do not replace it with a Tailwind rewrite, alter its visual system, or reorganize the page as part of factual edits. Treat the current typography, palette, spacing, layout, hero treatment, and section order as approved. Make only scoped, explicitly authorized changes; accessibility improvements must retain the intended visual design and should be recorded in issue #1.
 
 Preserve verified event details and all client-provided URL destinations. In particular, retain Tina’s displayed telephone number `+27 61 469 0479` and `tel:+27614690479`, the official event/ticket/email links, and the current SEO/social metadata unless an authorized source update requires a change. Do not substitute URLs or invent client facts.
 
